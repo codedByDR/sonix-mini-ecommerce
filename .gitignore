@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+reports/
+.scannerwork/
+__pycache__/
